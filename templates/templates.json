@@ -1,0 +1,27 @@
+[
+  {
+    "id": "t1",
+    "subject": "Quick question about {{company}}",
+    "body": "Hi {{name}},\n\nI noticed you're the {{role}} at {{company}} and I had a quick idea that could help with [specific outcome]. Would you be open to a 10-minute call next week to explore?\n\nThanks,\n[Your Name]"
+  },
+  {
+    "id": "t2",
+    "subject": "Found something useful for {{company}}",
+    "body": "Hello {{name}},\n\nI work with founders at companies like {{company}} to reduce [pain point]. If you're open, I can share a 2-slide summary — when's a good time?\n\nBest,\n[Your Name]"
+  },
+  {
+    "id": "t3",
+    "subject": "Idea for {{company}}'s growth",
+    "body": "Hey {{name}},\n\nSaw {{company}} tooling and had a quick idea about improving [metric]. No sales pitch — just something I think you'd appreciate. Want the 2-minute version?\n\nCheers,\n[Your Name]"
+  },
+  {
+    "id": "t4",
+    "subject": "A quick resource for {{role}}s at {{company}}",
+    "body": "Hi {{name}},\n\nAs a {{role}}, you might find this helpful: [link to resource]. If you'd like, I can tailor it to {{company}}'s situation.\n\nWarmly,\n[Your Name]"
+  },
+  {
+    "id": "t5",
+    "subject": "Two quick wins for {{company}}",
+    "body": "Hi {{name}},\n\nI helped another team increase [metric] by 20% with a small change. If you're curious, I can show the approach in one screenshot.\n\nRegards,\n[Your Name]"
+  }
+]
